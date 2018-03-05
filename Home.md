@@ -1,26 +1,7 @@
 
-# Roadmap de Diseño y Ludificación
+##Roadmap de Diseño y Ludificación
 
-## Definición del proyecto
-* Componentes bàsicos
-* Objetivo mínimo viable
-* Terapia que acompaña
+**Debe ser un material replicable por cualquier terapeuta, familia o comunidad
 
-## Integración de Consultores
-* Definir esquema de trabajo
-* Recopilar información
-
-## Diseño del prototipo
-* Bocetaje
-* Ilustración
-* Programación
-* Identidad visual
-
-## Grupo de prueba
-* Definir focus group
-* Seleccionar  espacio
-
-## Presentación
-* Diseño de presentación
-* Impresión del material
-* fabricación de las piezas
+*Debe permitir la colaboración y mejora de la comunidad / OpenSource
+*Debe poder ser usado en un círculo colectivo

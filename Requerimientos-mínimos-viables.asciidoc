@@ -1,6 +1,3 @@
-
-# Requerimientos mínimos viables
-
 ### Debe ser un material replicable por cualquier terapeuta, familia o comunidad
 * Debe ser estar al alcance y público para cualquier persona.
 * Debe usar materiales accesibles, económicos, durables y/o reparables.

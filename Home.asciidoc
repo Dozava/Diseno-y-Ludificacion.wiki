@@ -1,15 +1,23 @@
 
-# Roadmap de Diseño y Ludificación
+# Requerimientos mínimos viables
 
 ## Debe ser un material replicable por cualquier terapeuta, familia o comunidad
-
-* Debe usar materiales accesibles, económicos, durables y/o reparables
-* Debe considerar la participación del entorno social a través de intervenciones psicosociales
+* Debe ser estar al alcance y público para cualquier persona.
+* Debe usar materiales accesibles, económicos, durables y/o reparables.
+* Debe considerar la participación del entorno social a través de intervenciones psicosociales.
+* Debe tener instrucciones sobre su uso, construcción.
 
 ## Debe permitir la colaboración y mejora de la comunidad en su desarrollo / OpenSource
-## Debe acompañar y facilitar la labor del terapeúta
+* Debe tener la leyendo OpenSource.
+* Deben estar documentadas las bases teóricas de la terapia.
+* Debe estar documentado el desarrollo.
+
+## Debe acompañar y facilitar la labor del terapeuta
+* Debe apoyar la Terapia Cognitiva Conductual como: la respiración, concentración y re-significación de recuerdos traumáticos.
+* Debe considerarse la participación del terapeuta.
 
 ## Dinámica
-* Debe signficar un reto que la niña o niño quieran superar
-* Debe incluir diversión, relajación, incentivos, retos y ser acompañada por una instrucción
-* Debe apoyar la respiración, concentración y re-significación de recuerdos traumáticos
+* Debe ser atractivo para niñas y niños en la edad determinada.
+* Debe incluir diversión, relajación, incentivos, retos y ser acompañada por una instrucción.
+* Debe incluir detonantes del evento del Sismo #19S
+

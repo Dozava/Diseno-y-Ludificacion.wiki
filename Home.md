@@ -2,6 +2,7 @@
 ##Roadmap de Diseño y Ludificación
 
 **Debe ser un material replicable por cualquier terapeuta, familia o comunidad
+
 *Debe usar materiales accesibles, económicos, durables y/o reparables
 *Debe considerar la participación del entorno social a través de intervenciones psicosociales
 
